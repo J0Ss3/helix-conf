@@ -1,0 +1,12 @@
+theme = "gruvbox_dark_hard"
+
+[editor]
+true-color = true
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "bar"
+select = "underline"
+
+[editor.search]
+smart-case = false
