@@ -1,8 +1,5 @@
 # in <config_dir>/helix/languages.toml
 
-[language-server.mylang-lsp]
-command = "mylang-lsp"
-
 [language-server.bash-lsp]
 command = "bash-language-server"
 args = ["start"]
